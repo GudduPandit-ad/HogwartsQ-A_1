@@ -22,8 +22,8 @@ Task for WEC Recruitment
     ```
 - Make a .env file and add the following:
 ```bash
-API_KEY=AIzaSyAjL6Y53XgLBOn9WXfqb2T1C1eaCRxkBCg
-GOOGLE_APPLICATION_CREDENTIALS="client_secret_179152695557-v5o65e7tfd3e3mt4ucof3f9g3c7qmtot.apps.googleusercontent.com.json"
+API_KEY=
+GOOGLE_APPLICATION_CREDENTIALS=
 ```
 (will remove this commit later)
 
